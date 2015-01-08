@@ -11,10 +11,10 @@ virtualenv pyprophet
 cd pyprophet/
 source bin/activate
 
+pip install --upgrade pip
 easy_install -U distribute
 pip install numpy
 pip install matplotlib
-pip install numexpr==2.4 # some pip bug
 pip install pyprophet
 ```
 
